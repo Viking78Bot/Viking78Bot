@@ -1,6 +1,6 @@
 # ADAM Laboratory · Open Formal Mathematics & Quantum Tomography
 
-🌐 **Official Research Portal &Solved Conjectures Registry:** [**https://adamlaboratory.com**](https://adamlaboratory.com)
+🌐 **Official Research Portal & Solved Conjectures Registry:** [**https://adamlaboratory.com**](https://adamlaboratory.com)
 
 ---
 
